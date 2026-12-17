@@ -1,0 +1,235 @@
+.cc-detail-wrap {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.cc-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 1.1rem;
+  transition: color 0.15s ease;
+}
+
+.cc-back-link:hover {
+  color: var(--accent);
+}
+
+.cc-detail-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  padding: 2rem 2.1rem;
+  box-shadow: var(--shadow-hover);
+}
+
+.cc-detail-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.cc-closed-pill {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+}
+
+.cc-detail-card h1 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 0.9rem;
+}
+
+.cc-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.45rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.cc-detail-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+}
+
+.cc-detail-meta svg {
+  color: var(--accent);
+}
+
+.cc-detail-section {
+  margin-bottom: 1.5rem;
+}
+
+.cc-detail-section h3 {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.55rem;
+}
+
+.cc-overlap-hint {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--success);
+}
+
+.cc-detail-section p {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+.cc-detail-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cc-detail-skill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--primary-soft);
+  color: var(--primary-bright);
+  border: 1px solid var(--primary-border);
+  padding: 0.32rem 0.78rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.cc-detail-skill.matched {
+  background: var(--success-soft);
+  color: var(--success);
+  border-color: var(--success-border);
+}
+
+.cc-detail-employer {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  margin-bottom: 1.5rem;
+}
+
+.cc-detail-employer img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+}
+
+.cc-detail-employer span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.cc-detail-employer strong {
+  font-size: 0.96rem;
+  color: var(--text);
+}
+
+.cc-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.cc-detail-apply {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  background: var(--cta-grad);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.94rem;
+  padding: 0.78rem 1.55rem;
+  border-radius: 11px;
+  box-shadow: var(--glow-primary);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.cc-detail-apply:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.cc-detail-apply.applied {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid var(--success-border);
+  box-shadow: none;
+}
+
+.cc-detail-apply.disabled {
+  background: var(--surface-alt);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.cc-detail-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.76rem 1.3rem;
+  border-radius: 11px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.cc-detail-save:hover {
+  border-color: var(--primary-border);
+  background: var(--surface-hover);
+}
+
+.cc-detail-save.saved {
+  color: var(--accent);
+  border-color: var(--primary-border);
+  background: var(--primary-soft);
+}
+
+@media (max-width: 600px) {
+  .cc-detail-card {
+    padding: 1.4rem;
+  }
+  .cc-detail-card h1 {
+    font-size: 1.45rem;
+  }
+  .cc-detail-apply,
+  .cc-detail-save {
+    width: 100%;
+    justify-content: center;
+  }
+}

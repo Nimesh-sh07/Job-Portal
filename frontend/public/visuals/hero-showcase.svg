@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" fill="none">
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="640" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="120" y1="70" x2="520" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentPill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      @keyframes floatA { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+      @keyframes floatB { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(9px); } }
+      @keyframes pulseLine { 0%,100% { stroke-dashoffset: 0; opacity: 0.7; } 50% { stroke-dashoffset: -24; opacity: 1; } }
+      .float-a { animation: floatA 4.6s ease-in-out infinite; }
+      .float-b { animation: floatB 5.2s ease-in-out infinite; }
+      .dash-flow { stroke-dasharray: 6 6; animation: pulseLine 3s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Ambient Glow Backdrop -->
+  <circle cx="320" cy="250" r="220" fill="url(#bgGlow)"/>
+  <circle cx="320" cy="250" r="185" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="320" cy="250" r="235" stroke="#818cf8" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Main Dashboard Card -->
+  <g filter="url(#softShadow)">
+    <rect x="125" y="75" width="390" height="335" rx="22" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <!-- Top Window Bar -->
+    <circle cx="152" cy="99" r="5" fill="#f43f5e"/>
+    <circle cx="170" cy="99" r="5" fill="#f59e0b"/>
+    <circle cx="188" cy="99" r="5" fill="#10b981"/>
+    <rect x="240" y="92" width="160" height="14" rx="7" fill="#1e293b" stroke="#334155"/>
+
+    <!-- Candidate Profile Row inside Card -->
+    <circle cx="178" cy="154" r="24" fill="url(#accentPill)"/>
+    <circle cx="178" cy="147" r="8" fill="#ffffff"/>
+    <path d="M163 169 C165 160, 191 160, 193 169" fill="#ffffff"/>
+    <rect x="216" y="139" width="145" height="13" rx="6.5" fill="#f8fafc"/>
+    <rect x="216" y="160" width="102" height="9" rx="4.5" fill="#64748b"/>
+
+    <!-- Match Score Badge -->
+    <rect x="404" y="136" width="86" height="34" rx="17" fill="#064e3b" stroke="#10b981" stroke-width="1.2"/>
+    <text x="447" y="158" text-anchor="middle" fill="#34d399" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">94% FIT</text>
+
+    <!-- Skill Bar Rows -->
+    <rect x="152" y="202" width="336" height="46" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <rect x="166" y="216" width="66" height="18" rx="9" fill="#1d4ed8"/>
+    <text x="199" y="229" text-anchor="middle" fill="#dbeafe" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">React.js</text>
+    <rect x="242" y="216" width="68" height="18" rx="9" fill="#0f766e"/>
+    <text x="276" y="229" text-anchor="middle" fill="#ccfbf1" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Node.js</text>
+    <rect x="320" y="216" width="74" height="18" rx="9" fill="#4338ca"/>
+    <text x="357" y="229" text-anchor="middle" fill="#e0e7ff" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">MongoDB</text>
+    <rect x="404" y="216" width="68" height="18" rx="9" fill="#0369a1"/>
+    <text x="438" y="229" text-anchor="middle" fill="#e0f2fe" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Python</text>
+
+    <!-- Animated Progress Bars -->
+    <text x="154" y="276" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11" font-weight="600">Full-Stack MERN Developer</text>
+    <text x="486" y="276" text-anchor="end" fill="#38bdf8" font-family="Inter, sans-serif" font-size="11" font-weight="700">94%</text>
+    <rect x="152" y="284" width="336" height="8" rx="4" fill="#1e293b"/>
+    <rect x="152" y="284" width="314" height="8" rx="4" fill="url(#accentPill)"/>
+
+    <text x="154" y="318" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11" font-weight="600">Python &amp; FastAPI Engineer</text>
+    <text x="486" y="318" text-anchor="end" fill="#34d399" font-family="Inter, sans-serif" font-size="11" font-weight="700">86%</text>
+    <rect x="152" y="326" width="336" height="8" rx="4" fill="#1e293b"/>
+    <rect x="152" y="326" width="286" height="8" rx="4" fill="url(#emeraldGrad)"/>
+
+    <text x="154" y="360" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11" font-weight="600">React Native Mobile Engineer</text>
+    <text x="486" y="360" text-anchor="end" fill="#a78bfa" font-family="Inter, sans-serif" font-size="11" font-weight="700">79%</text>
+    <rect x="152" y="368" width="336" height="8" rx="4" fill="#1e293b"/>
+    <rect x="152" y="368" width="260" height="8" rx="4" fill="#8b5cf6"/>
+  </g>
+
+  <!-- Connector Lines -->
+  <path d="M98 148 L125 162" stroke="#38bdf8" stroke-width="2" class="dash-flow"/>
+  <path d="M515 320 L544 335" stroke="#10b981" stroke-width="2" class="dash-flow"/>
+
+  <!-- Floating Left Card: Resume Parsed -->
+  <g class="float-a" filter="url(#softShadow)">
+    <rect x="28" y="102" width="142" height="68" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.3"/>
+    <circle cx="54" cy="136" r="14" fill="#0284c7" fill-opacity="0.25"/>
+    <path d="M49 136 L53 140 L60 132" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="76" y="131" fill="#f8fafc" font-family="Inter, sans-serif" font-size="11" font-weight="700">Resume Parsed</text>
+    <text x="76" y="147" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">PDF &amp; DOCX Ready</text>
+  </g>
+
+  <!-- Floating Right Card: Instant Apply -->
+  <g class="float-b" filter="url(#softShadow)">
+    <rect x="466" y="306" width="148" height="68" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="1.3"/>
+    <circle cx="492" cy="340" r="14" fill="#059669" fill-opacity="0.25"/>
+    <path d="M487 340 L491 344 L498 336" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="514" y="335" fill="#f8fafc" font-family="Inter, sans-serif" font-size="11" font-weight="700">Skill Verified</text>
+    <text x="514" y="351" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">55+ Tech Taxonomy</text>
+  </g>
+</svg>

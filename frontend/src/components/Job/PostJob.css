@@ -1,0 +1,136 @@
+.cc-form-card {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--surface-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  padding: 2rem 2.1rem;
+  box-shadow: var(--shadow-hover);
+}
+
+.cc-form-card-head {
+  margin-bottom: 1.5rem;
+}
+
+.cc-form-card-head h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.cc-form-card-head p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-top: 0.25rem;
+}
+
+.cc-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.cc-post-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.cc-ranged-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.cc-post-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cc-post-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.cc-auto-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.cc-post-field input,
+.cc-post-field select,
+.cc-post-field textarea {
+  width: 100%;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font-size: 0.92rem;
+  padding: 0.72rem 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cc-post-field input:focus,
+.cc-post-field select:focus,
+.cc-post-field textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+.cc-post-field select option {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.cc-post-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.cc-post-submit {
+  width: 100%;
+  background: var(--cta-grad);
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  padding: 0.86rem 1.5rem;
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--glow-primary);
+  margin-top: 0.4rem;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.cc-post-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.cc-post-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 680px) {
+  .cc-form-card {
+    padding: 1.4rem;
+  }
+  .cc-post-row,
+  .cc-ranged-row {
+    grid-template-columns: 1fr;
+  }
+}

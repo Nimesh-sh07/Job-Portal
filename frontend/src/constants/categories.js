@@ -1,0 +1,17 @@
+export const JOB_CATEGORIES = [
+  "MERN Stack Development",
+  "Frontend Web Development",
+  "Mobile App Development",
+  "Artificial Intelligence",
+  "Data Science & Analytics",
+  "Cloud & DevOps",
+  "Information Technology",
+  "Graphics & Design",
+  "Accounting & Finance",
+  "Project Management",
+  "Marketing & Communications",
+  "Sales & Business Development",
+  "Customer Service",
+  "Human Resources",
+  "Others",
+];

@@ -1,0 +1,152 @@
+.cc-apply-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.cc-apply-card {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--surface-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  padding: 2rem 2.1rem;
+  box-shadow: var(--shadow-hover);
+}
+
+.cc-apply-head {
+  margin-bottom: 1.5rem;
+}
+
+.cc-apply-head h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.cc-apply-head p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.cc-apply-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.cc-apply-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.cc-apply-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cc-apply-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.cc-apply-field input[type="text"],
+.cc-apply-field input[type="email"],
+.cc-apply-field input[type="tel"],
+.cc-apply-field textarea {
+  width: 100%;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.72rem 0.9rem;
+  font-size: 0.92rem;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cc-apply-field input:focus,
+.cc-apply-field textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+.cc-apply-field textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.cc-attached-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid var(--success-border);
+  border-radius: 10px;
+  padding: 0.62rem 0.85rem;
+  font-size: 0.84rem;
+}
+
+.cc-apply-file {
+  background: var(--surface-alt);
+  border: 1px dashed var(--border-strong);
+  border-radius: 10px;
+  padding: 0.65rem 0.8rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.cc-apply-file:hover {
+  border-color: var(--primary);
+}
+
+.cc-file-ok {
+  color: var(--success);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.cc-file-err {
+  color: var(--danger);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.cc-apply-submit {
+  width: 100%;
+  background: var(--cta-grad);
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  padding: 0.86rem 1.4rem;
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--glow-primary);
+  margin-top: 0.35rem;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.cc-apply-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.cc-apply-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .cc-apply-card {
+    padding: 1.4rem;
+  }
+  .cc-apply-row {
+    grid-template-columns: 1fr;
+  }
+}

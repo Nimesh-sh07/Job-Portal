@@ -1,0 +1,271 @@
+/* === CareerConnect Global Design System (Dark Default & Light) === */
+:root,
+[data-theme="dark"] {
+  --bg: #080d18;
+  --bg-accent:
+    radial-gradient(ellipse 60% 48% at 12% 18%, rgba(37, 99, 235, 0.16), transparent 65%),
+    radial-gradient(ellipse 52% 46% at 88% 22%, rgba(56, 189, 248, 0.13), transparent 64%),
+    radial-gradient(ellipse 55% 40% at 50% 95%, rgba(99, 102, 241, 0.1), transparent 62%);
+  --navbar-bg: rgba(10, 16, 30, 0.86);
+  --surface: #111a2e;
+  --surface-card: linear-gradient(155deg, rgba(24, 37, 62, 0.92), rgba(14, 22, 39, 0.97));
+  --surface-alt: #18233a;
+  --surface-hover: #1e2d48;
+  --banner-bg: linear-gradient(90deg, rgba(23, 39, 64, 0.9), rgba(18, 30, 52, 0.88));
+  --glass-bg: rgba(14, 22, 40, 0.82);
+  --text: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --muted: #94a3b8;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --primary: #3b82f6;
+  --primary-bright: #60a5fa;
+  --primary-hover: #2563eb;
+  --primary-soft: rgba(59, 130, 246, 0.16);
+  --primary-border: rgba(59, 130, 246, 0.36);
+  --accent: #22d3ee;
+  --cta-grad: linear-gradient(135deg, #3b82f6 0%, #0ea5e9 55%, #06b6d4 100%);
+  --success: #34d399;
+  --success-soft: rgba(16, 185, 129, 0.15);
+  --success-border: rgba(16, 185, 129, 0.34);
+  --warning: #fbbf24;
+  --warning-soft: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(245, 158, 11, 0.34);
+  --danger: #f87171;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --danger-border: rgba(239, 68, 68, 0.34);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+  --shadow-hover: 0 20px 44px rgba(2, 6, 23, 0.65);
+  --glow-primary: 0 8px 26px rgba(14, 165, 233, 0.32);
+}
+
+[data-theme="light"] {
+  --bg: #f4f7fb;
+  --bg-accent:
+    radial-gradient(ellipse 60% 45% at 12% 14%, rgba(37, 99, 235, 0.08), transparent 65%),
+    radial-gradient(ellipse 52% 45% at 88% 18%, rgba(6, 182, 212, 0.07), transparent 62%);
+  --navbar-bg: rgba(255, 255, 255, 0.9);
+  --surface: #ffffff;
+  --surface-card: linear-gradient(155deg, #ffffff, #f8fafc);
+  --surface-alt: #f1f5f9;
+  --surface-hover: #e8eef6;
+  --banner-bg: linear-gradient(90deg, #eff6ff, #f0f9ff);
+  --glass-bg: rgba(255, 255, 255, 0.88);
+  --text: #0f172a;
+  --text-secondary: #334155;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --primary: #2563eb;
+  --primary-bright: #1d4ed8;
+  --primary-hover: #1d4ed8;
+  --primary-soft: #eff6ff;
+  --primary-border: #bfdbfe;
+  --accent: #0891b2;
+  --cta-grad: linear-gradient(135deg, #2563eb 0%, #0284c7 60%, #0891b2 100%);
+  --success: #059669;
+  --success-soft: #ecfdf5;
+  --success-border: #a7f3d0;
+  --warning: #b45309;
+  --warning-soft: #fffbeb;
+  --warning-border: #fde68a;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  --shadow-hover: 0 16px 36px rgba(15, 23, 42, 0.11);
+  --glow-primary: 0 8px 22px rgba(37, 99, 235, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--bg);
+  background-image: var(--bg-accent);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* Shared section heading & utility classes */
+.cc-section-heading {
+  text-align: center;
+  margin-bottom: 2.25rem;
+}
+
+.cc-section-eyebrow {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.45rem;
+}
+
+.cc-section-heading h3 {
+  font-size: 1.95rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.cc-section-heading p {
+  color: var(--muted);
+  font-size: 0.96rem;
+  margin-top: 0.4rem;
+}
+
+.cc-page-shell {
+  min-height: calc(100vh - 136px);
+  padding: 2.25rem 1.5rem 3.5rem;
+  color: var(--text);
+}
+
+.cc-page-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.cc-page-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cc-page-head h1 {
+  font-size: 1.95rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.cc-page-head p {
+  color: var(--muted);
+  font-size: 0.94rem;
+  margin-top: 0.25rem;
+}
+
+.cc-count-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--primary-soft);
+  color: var(--accent);
+  border: 1px solid var(--primary-border);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.36rem 0.85rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Shared 404 Page */
+.cc-notfound {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.25rem;
+}
+
+.cc-notfound-card {
+  max-width: 520px;
+  width: 100%;
+  background: var(--surface-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.cc-notfound-card img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 1.25rem;
+}
+
+.cc-notfound-card h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.cc-notfound-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.cc-notfound-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  background: var(--cta-grad);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0.78rem 1.5rem;
+  border-radius: 11px;
+  box-shadow: var(--glow-primary);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.cc-notfound-link:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
